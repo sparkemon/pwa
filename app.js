@@ -110,7 +110,15 @@ function card(p) {
   const head = el('div', 'card-head');
   head.appendChild(iconFor(p));
   const title = el('div');
-  title.appendChild(el('h2', null, p.name));
+  const h2 = el('h2');
+  if (p.url && /^https?:\/\//i.test(p.url)) {
+    const a = el('a', 'title-link', p.name);
+    a.href = p.url;
+    h2.appendChild(a);
+  } else {
+    h2.textContent = p.name;
+  }
+  title.appendChild(h2);
   const meta = el('div', 'meta');
   if (p.type) meta.appendChild(el('span', 'badge', p.type));
   if (p.status) meta.appendChild(el('span', `badge status-${p.status.toLowerCase()}`, p.status));

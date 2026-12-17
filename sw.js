@@ -1,7 +1,7 @@
 'use strict';
 
 // Change this number when you change index.html, styles.css or app.js.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = `start-page-${VERSION}`;
 const SHELL = [
   './',

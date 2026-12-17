@@ -18,6 +18,7 @@ Edit [`projects.json`](projects.json) on github.com and commit. The site updates
 ```json
 {
   "name": "My App",                 // required
+  "url": "https://sparkemon.github.io/my-app/", // optional; tap the name to open it
   "icon": "icons/my-app.png",       // optional; no icon = first letter
   "type": "Android",                // Android | iOS | Web | Tool
   "status": "Active",               // Active | Paused | Idea
