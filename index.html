@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Projects</title>
+  <meta name="description" content="Start page for all my IT projects">
+  <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/app-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/app-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Projects</h1>
+    <input id="search" type="search" placeholder="Search name, text, tags…" autocomplete="off" aria-label="Search projects">
+    <div class="filters">
+      <div class="chips" id="type-filter" role="group" aria-label="Filter by type"></div>
+      <div class="chips" id="status-filter" role="group" aria-label="Filter by status"></div>
+    </div>
+  </header>
+
+  <main>
+    <p id="count" class="muted" aria-live="polite"></p>
+    <ul id="list" class="grid"></ul>
+    <p id="empty" class="muted center" hidden>No projects match.</p>
+  </main>
+
+  <div id="note" class="note" role="status" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
