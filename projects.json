@@ -1,6 +1,22 @@
 {
   "projects": [
     {
+      "name": "Bakery Web App",
+      "type": "Web",
+      "status": "Active",
+      "description": "Web app for a bakery.",
+      "tags": [
+        "web",
+        "bakery"
+      ],
+      "links": [
+        {
+          "label": "Repo",
+          "url": "https://github.com/sparkemon/bakery_web_app"
+        }
+      ]
+    },
+    {
       "name": "Example Android App",
       "type": "Android",
       "status": "Idea",
