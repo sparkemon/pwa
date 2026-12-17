@@ -1,7 +1,7 @@
 'use strict';
 
 // Change this number when you change index.html, styles.css or app.js.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const CACHE = `start-page-${VERSION}`;
 const SHELL = [
   './',
@@ -27,7 +27,10 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  const url = new URL(req.url);
+  if (req.method !== 'GET' || url.origin !== location.origin) return;
+  // Apps in sub-folders (like bakery/) are not cached by the start page.
+  if (url.pathname.includes('/bakery/')) return;
 
   // projects.json: network first, saved copy when offline.
   if (req.url.includes('projects.json')) {

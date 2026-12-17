@@ -12,14 +12,14 @@
       "links": [
         {
           "label": "Open",
-          "url": "https://sparkemon.github.io/bakery_web_app/"
+          "url": "https://sparkemon.github.io/pwa/bakery/"
         },
         {
           "label": "Repo",
           "url": "https://github.com/sparkemon/bakery_web_app"
         }
       ],
-      "url": "https://sparkemon.github.io/bakery_web_app/"
+      "url": "https://sparkemon.github.io/pwa/bakery/"
     },
     {
       "name": "Example Android App",
