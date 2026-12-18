@@ -20,44 +20,6 @@
         }
       ],
       "url": "https://sparkemon.github.io/bakery_web_app/"
-    },
-    {
-      "name": "Example Android App",
-      "type": "Android",
-      "status": "Idea",
-      "description": "Example card. Change or delete it in projects.json.",
-      "tags": [
-        "example"
-      ],
-      "links": [
-        {
-          "label": "Play Store",
-          "url": "https://play.google.com/store"
-        },
-        {
-          "label": "Docs",
-          "url": "https://developer.android.com"
-        }
-      ]
-    },
-    {
-      "name": "Example iOS App",
-      "type": "iOS",
-      "status": "Paused",
-      "description": "Example card. Change or delete it in projects.json.",
-      "tags": [
-        "example"
-      ],
-      "links": [
-        {
-          "label": "App Store",
-          "url": "https://www.apple.com/app-store/"
-        },
-        {
-          "label": "Docs",
-          "url": "https://developer.apple.com"
-        }
-      ]
     }
   ]
 }
